@@ -1,0 +1,293 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f2f5;
+}
+
+.topbar {
+  background-color: #0078d7;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.5em;
+  color: white;
+}
+
+.topbar nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.topbar nav a:hover {
+  text-decoration: underline;
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lista {
+  margin: 0 10px;
+}
+
+.lista a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95em;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+}
+
+.lista a:hover {
+  background-color: #005fa3;
+}
+
+.lista-r a {
+  background-color: #ff4d4d;
+}
+
+.lista-r a:hover {
+  background-color: #cc0000;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 20px;
+}
+
+.cover-wrapper {
+  position: relative;
+}
+
+.cover-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 2px solid #ddd;
+}
+
+.change-cover-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #005fa3;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85em;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  margin-top: -60px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+  z-index: 1;
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-right: 20px;
+}
+
+.user-name h2 {
+  margin: 0;
+  font-size: 1.6em;
+  color: #333;
+}
+
+.change-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background-color: #0078d7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85em;
+}
+
+.change-btn:hover {
+  background-color: #005fa3;
+}
+
+/* Formulario de publicación */
+form input[type="text"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+form input[type="submit"] {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+form input[type="submit"]:hover {
+  background-color: #005fa3;
+}
+
+/* Tarjetas de publicaciones */
+.publicacion {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+}
+
+.publicacion h3 {
+  margin-top: 0;
+  color: #0078d7;
+}
+
+.publicacion .imagen {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.publicacion p {
+  margin: 8px 0;
+  color: #333;
+  font-size: 0.95em;
+}
+
+/* 📱 Responsive para móviles */
+@media screen and (max-width: 600px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .lista {
+    margin: 5px 0;
+  }
+
+  .container {
+    padding: 10px;
+    margin: 10px;
+  }
+
+  .profile-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .user-name h2 {
+    font-size: 1.2em;
+  }
+
+  .change-btn,
+  .change-cover-btn,
+  form input[type="submit"] {
+    width: 100%;
+    text-align: center;
+  }
+}
+/* Formulario de publicación */
+form input[type="text"],
+form textarea,
+form select,
+form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+  background-color: #fdfdfd;
+  box-sizing: border-box;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+form input[type="file"] {
+  background-color: #fff;
+  cursor: pointer;
+  font-size: 0.95em;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+form input[type="submit"] {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.2s ease;
+}
+
+form input[type="submit"]:hover {
+  background-color: #005fa3;
+}
+
+/* Responsive para el formulario */
+@media screen and (max-width: 600px) {
+  form input[type="submit"],
+  form input[type="file"],
+  form input[type="text"],
+  form textarea,
+  form select {
+    width: 100%;
+    text-align: center;
+  }
+}

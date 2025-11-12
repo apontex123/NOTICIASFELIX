@@ -1,0 +1,207 @@
+/* 🔷 Fondo y fuente general */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f2f5;
+}
+
+/* 🔷 Barra superior uniforme */
+.topbar {
+  background-color: #0078d7;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+.titulo-barra {
+  margin: 0;
+  font-size: 1.5em;
+  color: white;
+}
+
+/* 🔷 Menú de navegación */
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lista {
+  margin: 0 10px;
+}
+
+.lista a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95em;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+}
+
+.lista a:hover {
+  background-color: #005fa3;
+}
+
+.lista-r a {
+  background-color: #ff4d4d;
+}
+
+.lista-r a:hover {
+  background-color: #cc0000;
+}
+
+/* 📦 Contenedor principal */
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+/* 📝 Títulos de contenido */
+.contenido-titulo {
+  color: #0078d7;
+  font-size: 1.6em;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* 🔍 Formulario de búsqueda */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+button {
+  align-self: center;
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* 👤 Tarjeta de usuario */
+.usuario-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: #eef6ff;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease;
+}
+
+.usuario-card:hover {
+  background-color: #dbeeff;
+}
+
+.usuario-card .foto-autor {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0078d7;
+}
+
+.usuario-card .nombre-autor {
+  font-size: 1.1em;
+  color: #0078d7;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* 🧩 Tarjeta de publicación */
+.publicacion {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  margin-bottom: 30px;
+  transition: box-shadow 0.3s ease;
+}
+
+.publicacion:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.autor-publicacion {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.foto-autor {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+  border: 2px solid #ccc;
+}
+
+.nombre-autor {
+  font-weight: bold;
+  color: #333;
+}
+
+.publicacion h3 {
+  margin-top: 0;
+  color: #0078d7;
+}
+
+.publicacion img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.publicacion p {
+  line-height: 1.6;
+  color: #333;
+}
+
+.publicacion small {
+  color: #777;
+}
+
+/* 📎 Pie de página */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #f9f9f9;
+  color: #555;
+  font-size: 0.9em;
+  border-top: 1px solid #ddd;
+  margin-top: 40px;
+}
